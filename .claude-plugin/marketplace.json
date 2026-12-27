@@ -1,0 +1,47 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "waybettercode",
+  "metadata": {
+    "description": "Minimal engineering, AST/token context compression, code review, PR automation, and zero-comment strict UI skill suite for AI coding agents.",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
+  },
+  "plugins": [
+    {
+      "name": "waybettercode",
+      "description": "Multi-command coding discipline suite: smallest complete change, AST/signature token compression, Heisenbug-free reviews, automated PR loops, and zero-bloat refactoring.",
+      "version": "1.0.0",
+      "author": {
+        "name": "futurista",
+        "url": "https://github.com/futurist4"
+      },
+      "source": "./",
+      "skills": [
+        "./skills/thats-the-point",
+        "./skills/code-review",
+        "./skills/code-audit",
+        "./skills/lean-context",
+        "./skills/zero-bloat",
+        "./skills/task-to-pr",
+        "./skills/tech-debt"
+      ],
+      "category": "development",
+      "homepage": "https://github.com/futurist4/waybettercode",
+      "repository": "https://github.com/futurist4/waybettercode",
+      "license": "Apache-2.0",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "clean-code",
+        "code-review",
+        "yagni",
+        "token-optimization",
+        "ast-compression",
+        "anti-slop"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "waybettercode",
+  "owner": {
+    "name": "futurista"
+  },
+  "metadata": {
+    "description": "Minimal engineering, AST context compression, and code audit skill suite for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "waybettercode",
+      "source": "./"
+    }
+  ]
+}

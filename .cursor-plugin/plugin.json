@@ -1,0 +1,21 @@
+{
+  "name": "waybettercode",
+  "version": "1.0.0",
+  "description": "Multi-command minimal engineering, AST context compression, code review, and zero-bloat suite for AI coding agents.",
+  "author": {
+    "name": "futurista"
+  },
+  "homepage": "https://github.com/futurist4/waybettercode",
+  "repository": "https://github.com/futurist4/waybettercode",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "clean-code",
+    "code-review",
+    "yagni",
+    "token-optimization",
+    "ast-compression"
+  ],
+  "skills": "./skills/"
+}

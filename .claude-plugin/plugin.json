@@ -1,0 +1,23 @@
+{
+  "name": "waybettercode",
+  "description": "Multi-command engineering skill suite combining minimal reuse-first coding, AST/token context compression, code review/audit, and strict zero-comment / clean-UI rules.",
+  "version": "1.0.0",
+  "author": {
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
+  },
+  "homepage": "https://github.com/futurist4/waybettercode",
+  "repository": "https://github.com/futurist4/waybettercode",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "clean-code",
+    "code-review",
+    "yagni",
+    "token-optimization",
+    "ast-compression",
+    "anti-slop"
+  ],
+  "skills": "./.claude/skills/"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "waybettercode",
+  "version": "1.0.0",
+  "description": "Multi-command minimal engineering, AST context compression, code review, and zero-bloat suite for AI coding agents.",
+  "author": {
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
+  },
+  "homepage": "https://github.com/futurist4/waybettercode",
+  "repository": "https://github.com/futurist4/waybettercode",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "clean-code",
+    "code-review",
+    "yagni",
+    "token-optimization",
+    "ast-compression",
+    "anti-slop"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WayBetterCode",
+    "shortDescription": "Minimal, token-lean, production-ready coding standards.",
+    "longDescription": "Multi-command skill suite combining reuse-first minimal code changes, AST/signature context compression, Heisenbug-free reviews and audits, and strict zero-comment & clean-UI rules.",
+    "developerName": "futurista",
+    "category": "Development",
+    "websiteURL": "https://github.com/futurist4/waybettercode",
+    "defaultPrompt": [
+      "Implement this with the smallest complete change and zero bloat.",
+      "Review this diff for bugs, Heisenbugs, security issues, and unnecessary code.",
+      "Audit this repo for dead code, redundant abstractions, and duplicated logic."
+    ]
+  }
+}
